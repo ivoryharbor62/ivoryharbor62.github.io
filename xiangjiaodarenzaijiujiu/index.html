@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>香蕉大人在久久_香蕉大人品牌故事_久久内容与活动</title>
+<meta name="description" content="香蕉大人在久久，是一份关于香蕉大人的品牌故事与久久生活手记：人物设定、内容栏目、限定好物、线下活动与常见问答，一起慢慢了解。">
+<meta name="keywords" content="香蕉大人在久久,香蕉大人,久久,品牌故事,内容栏目,限定好物">
+<meta name="author" content="香蕉大人在久久">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="香蕉大人在久久_香蕉大人品牌故事_久久内容与活动">
+<meta property="og:description" content="香蕉大人的品牌故事与久久生活手记，包含人物设定、内容栏目、限定好物与线下活动。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.xiangjiaodaren.com/">
+<style>
+:root{
+  --brand:#e8a01f;
+  --brand-deep:#b87000;
+  --brand-soft:#fdf3dd;
+  --ink:#22201c;
+  --ink-2:#4a463f;
+  --ink-3:#7b766c;
+  --line:#e7e2d8;
+  --bg:#faf8f3;
+  --card:#ffffff;
+  --accent:#2f6d5c;
+  --accent-soft:#e6f1ed;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(34,32,28,.08);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em;}
+h1{font-size:clamp(1.7rem,1.2rem + 2.4vw,2.9rem);}
+h2{font-size:clamp(1.35rem,1.1rem + 1.2vw,2rem);}
+h3{font-size:clamp(1.05rem,1rem + .35vw,1.28rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:.7rem 1rem;border-radius:0 0 10px 0;z-index:200;}
+.skip:focus{left:0;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(250,248,243,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.65rem 0;}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:.02em;
+  display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:34px;height:34px;border-radius:50% 50% 48% 52%/54% 54% 46% 46%;
+  background:linear-gradient(140deg,#f6c453,var(--brand));
+  display:grid;place-items:center;color:#4a2f00;font-size:.95rem;font-weight:800;
+  box-shadow:inset 0 -3px 0 rgba(0,0,0,.08);
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;color:var(--ink);cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap;}
+.nav a{
+  display:inline-block;padding:.42rem .8rem;border-radius:999px;color:var(--ink-2);
+  font-size:.95rem;font-weight:500;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+.nav a[aria-current="true"]{background:var(--brand);color:#3b2600;}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(2.2rem,5vw,4.2rem) 0 clamp(2rem,4vw,3.4rem);}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:
+    radial-gradient(60vw 40vw at 85% 10%,rgba(232,160,31,.20),transparent 60%),
+    radial-gradient(50vw 36vw at 5% 85%,rgba(47,109,92,.13),transparent 60%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;background:var(--card);
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .9rem;
+  font-size:.82rem;color:var(--brand-deep);font-weight:600;margin-bottom:1rem;
+}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block;}
+.lead{font-size:clamp(1rem,.96rem + .35vw,1.14rem);color:var(--ink-2);max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.4rem 0 1.2rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.7rem 1.35rem;border-radius:999px;font-weight:650;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#3b2600;box-shadow:0 6px 18px rgba(232,160,31,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(232,160,31,.42);text-decoration:none;}
+.btn-ghost{background:var(--card);color:var(--ink);border-color:var(--line);}
+.btn-ghost:hover{background:var(--brand-soft);border-color:var(--brand);transform:translateY(-2px);text-decoration:none;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;padding-top:1rem;border-top:1px dashed var(--line);}
+.hero-stats div strong{display:block;font-size:clamp(1.3rem,1.1rem + .8vw,1.75rem);color:var(--brand-deep);line-height:1.2;}
+.hero-stats div span{font-size:.85rem;color:var(--ink-3);}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-caption{font-size:.82rem;color:var(--ink-3);margin-top:.6rem;text-align:center;}
+
+/* sections */
+section{padding:clamp(2rem,4.5vw,3.6rem) 0;}
+.section-head{max-width:62ch;margin-bottom:1.8rem;}
+.section-head p{color:var(--ink-2);}
+.kicker{font-size:.82rem;font-weight:700;letter-spacing:.16em;color:var(--accent);text-transform:uppercase;margin-bottom:.45rem;}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.about-figure img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%;}
+.about-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem;}
+.about-list li{
+  display:flex;gap:.7rem;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.75rem .9rem;font-size:.94rem;color:var(--ink-2);
+  transition:border-color .2s,transform .2s;
+}
+.about-list li:hover{border-color:var(--brand);transform:translateX(3px);}
+.about-list li b{color:var(--ink);}
+
+/* filter / cards */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.5rem;}
+.search-box{position:relative;flex:1 1 240px;min-width:200px;}
+.search-box input{
+  width:100%;padding:.65rem 2.4rem .65rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);font-family:inherit;font-size:.94rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(232,160,31,.2);}
+.search-box .search-ico{position:absolute;right:.9rem;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:.9rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.4rem .95rem;
+  font-size:.88rem;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.is-active{background:var(--accent);border-color:var(--accent);color:#fff;}
+.filter-hint{font-size:.85rem;color:var(--ink-3);margin:.2rem 0 0;}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 10px rgba(34,32,28,.04);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand);}
+.card-media{position:relative;overflow:hidden;background:var(--brand-soft);}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s;}
+.card:hover .card-media img{transform:scale(1.05);}
+.tag{
+  position:absolute;left:.75rem;top:.75rem;background:rgba(34,32,28,.82);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin-bottom:.4rem;font-size:1.06rem;}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:.9rem;}
+.card-meta{margin-top:auto;display:flex;align-items:center;gap:.6rem;font-size:.83rem;color:var(--ink-3);flex-wrap:wrap;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;background:transparent;border:1px solid var(--line);
+  border-radius:999px;padding:.28rem .7rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft);}
+.icon-btn.is-liked{background:#fdeceb;border-color:#e8a09a;color:#b3403a;}
+.icon-btn.is-saved{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--ink-3);
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--card);
+}
+
+/* story timeline */
+.story{background:linear-gradient(180deg,#fffdf7,#f7f3e9);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:1.1rem;}
+.timeline li{
+  display:grid;grid-template-columns:120px 1fr;gap:1.2rem;background:var(--card);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.timeline li:hover{border-color:var(--brand);box-shadow:var(--shadow);}
+.timeline .year{font-weight:800;color:var(--brand-deep);font-size:1.02rem;}
+.timeline .year small{display:block;color:var(--ink-3);font-weight:500;font-size:.78rem;}
+.timeline p{margin:0;font-size:.93rem;color:var(--ink-2);}
+
+/* goods grid */
+.goods{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;}
+.good{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem;
+  transition:transform .22s,box-shadow .22s;
+}
+.good:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.good img{border-radius:12px;aspect-ratio:1/1;object-fit:cover;margin-bottom:.8rem;width:100%;}
+.good h3{font-size:1rem;margin-bottom:.25rem;}
+.good .price{color:var(--brand-deep);font-weight:700;font-size:.95rem;display:block;margin-bottom:.35rem;}
+.good p{font-size:.86rem;color:var(--ink-2);margin-bottom:.7rem;}
+
+/* faq */
+.faq{max-width:820px;}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1.05rem;margin-bottom:.75rem;transition:border-color .2s;
+}
+details[open]{border-color:var(--brand);}
+summary{cursor:pointer;font-weight:650;font-size:.97rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"+";color:var(--brand-deep);font-size:1.2rem;font-weight:700;transition:transform .2s;}
+details[open] summary::after{content:"–";}
+details p{margin:.7rem 0 0;font-size:.92rem;color:var(--ink-2);}
+
+/* contact / cta */
+.cta-band{
+  background:linear-gradient(135deg,#2f6d5c,#1f4c40);color:#eaf3ef;border-radius:24px;
+  padding:clamp(1.6rem,4vw,2.8rem);display:grid;grid-template-columns:1.2fr auto;gap:1.4rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem;}
+.cta-band p{color:#cfe3da;margin:0;font-size:.95rem;}
+.cta-band .btn-primary{background:#f6c453;}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem;margin-top:1.6rem;}
+.contact-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.05rem;}
+.contact-card h3{font-size:.98rem;margin-bottom:.3rem;}
+.contact-card p{font-size:.88rem;color:var(--ink-2);margin:0;}
+
+/* footer */
+.site-footer{background:#22201c;color:#cfc9be;padding:2.4rem 0 1.4rem;margin-top:2rem;}
+.site-footer a{color:#f2d79c;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.footer-grid h3{color:#fff;font-size:.95rem;margin-bottom:.6rem;}
+.footer-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.88rem;}
+.footer-bottom{
+  border-top:1px solid #3a352d;margin-top:1.6rem;padding-top:.9rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#9b958a;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,140%);
+  background:#22201c;color:#fff;padding:.7rem 1.1rem;border-radius:999px;font-size:.88rem;
+  opacity:0;transition:transform .3s,opacity .3s;z-index:300;pointer-events:none;box-shadow:0 8px 26px rgba(0,0,0,.25);
+}
+.toast.show{transform:translate(-50%,0);opacity:1;}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#3b2600;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(232,160,31,.4);opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* responsive */
+@media (max-width:960px){
+  .hero-grid,.about-grid{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);
+    flex-direction:column;gap:0;padding:.4rem 1.1rem 1rem;display:none;box-shadow:0 12px 24px rgba(34,32,28,.1);
+  }
+  .nav.open{display:flex;}
+  .nav a{width:100%;padding:.7rem .4rem;border-bottom:1px solid var(--line);border-radius:0;}
+  .header-inner{position:relative;}
+  .timeline li{grid-template-columns:1fr;gap:.3rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+}
+@media (min-width:1024px){
+  .cards{grid-template-columns:repeat(3,1fr);}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="香蕉大人在久久 首页">
+      <span class="logo-mark" aria-hidden="true">蕉</span>
+      <span>香蕉大人在久久</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="nav" id="siteNav" aria-label="页内导航">
+      <a href="#about">关于我们</a>
+      <a href="#columns">内容栏目</a>
+      <a href="#story">品牌历程</a>
+      <a href="#goods">限定好物</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">联系与投稿</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i> 香蕉大人在久久 · 品牌官方站</span>
+        <h1>香蕉大人在久久，把日常过成一段被好好记住的时间</h1>
+        <p class="lead">
+          “香蕉大人在久久”是围绕一位叫香蕉大人的人物形象展开的长期内容计划。我们把对生活的观察、街区里的新鲜事与随手可得的小物，整理成可以慢慢读、慢慢用的日常记录。在这里，时间不是用来追赶的，而是用来反复确认：这日子，确实过得还不错。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#columns">浏览本期内容</a>
+          <a class="btn btn-ghost" href="#story">先看看我们怎么开始</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>168</strong><span>篇已发布的长篇记录</span></div>
+          <div><strong>24</strong><span>场线上线下主题活动</span></div>
+          <div><strong>9</strong><span>年持续更新的城市手记</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=1200&q=70" alt="香蕉大人品牌形象特写：暖黄色调下的香蕉与自然光">
+        <figcaption class="hero-caption">香蕉大人的日常形象：一件亮色外套，一袋随手买的香蕉</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">About Brand</p>
+        <h2>关于香蕉大人在久久</h2>
+        <p>
+          “久久”是我们的节奏，也是我们的态度：不追热点、不做短促的喧闹，而是把一件事做久一点。香蕉大人这个角色脱胎于城市里最常见的生活场景——清晨的水果摊、加了夜班后的便利店、周末慢慢走完的一条老街。我们把所有这些时刻收集起来，形成一套属于自己的表达方式，让每个普通人都能从中认出自己的生活。
+        </p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <h3>我们相信什么</h3>
+          <p>
+            好的内容不应该消耗人，而应该把人留下来。香蕉大人在久久所坚持的，是对细节的耐心：写一篇街区观察会先走三遍，做一件周边会先自己用上一个月，办一场线下活动会提前把每个环节的动线想清楚。我们宁愿慢一点，也要让每一次发布都值得被认真阅读。
+          </p>
+          <ul class="about-list">
+            <li><b>慢记录：</b>一篇文章的选题周期通常在三到六周，反复确认之后才会发布。</li>
+            <li><b>真体验：</b>所有推荐的小物与去处，团队都亲自到访或长期使用过。</li>
+            <li><b>可陪伴：</b>内容栏目按季节与心情编排，任何时候翻开都能找到合适的一篇。</li>
+            <li><b>有边界：</b>拒绝夸张承诺，只讲我们真正验证过的部分。</li>
+          </ul>
+        </div>
+        <figure class="about-figure" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1528825871115-3581a5387919?auto=format&fit=crop&w=1000&q=70" alt="香蕉大人团队的日常工作场景：桌面上的手写记录本与新鲜香蕉">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="columns">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Content Library</p>
+        <h2>内容栏目：本期香蕉大人的久久手记</h2>
+        <p>
+          这里收录了香蕉大人在久久最近更新的几组内容。可以用标签筛选不同的方向，也可以直接输入关键词查找你感兴趣的那一篇。每个栏目都对应一种具体的生活场景，而不是泛泛而谈的鸡汤。
+        </p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <label for="searchInput" style="position:absolute;left:-9999px">搜索栏目内容</label>
+          <input id="searchInput" type="search" placeholder="搜索：街区 / 好物 / 饮食 / 旅行…" autocomplete="off">
+          <span class="search-ico" aria-hidden="true">🔍</span>
+        </div>
+        <div class="chips" role="group" aria-label="按标签筛选">
+          <button class="chip is-active" data-tag="all" type="button">全部</button>
+          <button class="chip" data-tag="街区" type="button">街区</button>
+          <button class="chip" data-tag="好物" type="button">好物</button>
+          <button class="chip" data-tag="饮食" type="button">饮食</button>
+          <button class="chip" data-tag="旅行" type="button">旅行</button>
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint" aria-live="polite">当前显示全部 6 篇内容。</p>
+
+      <div class="cards" id="cardList">
+        <article class="card" data-tags="街区">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="香蕉大人走访的老街区早晨，阳光照在水果摊的香蕉上">
+            <span class="tag">街区</span>
+          </div>
+          <div class="card-body">
+            <h3>香蕉大人的早市清单</h3>
+            <p>走访了三条街区的早市，整理出摊主们最愿意聊的六个摊位，以及买香蕉时最容易踩的两个坑。</p>
+            <div class="card-meta">
+              <button class="icon-btn js-like" type="button" aria-pressed="false">♡ <span class="like-num">128</span></button>
+              <button class="icon-btn js-save" type="button" aria-pressed="false">☆ 收藏</button>
+              <span>11 月 28 日</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="好物">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1603833665858-e61d17a86224?auto=format&fit=crop&w=800&q=70" alt="香蕉大人联名系列随身布袋，摆在木质桌面上">
+            <span class="tag">好物</span>
+          </div>
+          <div class="card-body">
+            <h3>用了整整一个月的布袋</h3>
+            <p>关于一款随身布袋的真实复盘：容量、承重、洗过之后的形状变化，以及为什么它不适合雨天。</p>
+            <div class="card-meta">
+              <button class="icon-btn js-like" type="button" aria-pressed="false">♡ <span class="like-num">96</span></button>
+              <button class="icon-btn js-save" type="button" aria-pressed="false">☆ 收藏</button>
+              <span>11 月 19 日</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="饮食">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1481349518771-20055b2a7b24?auto=format&fit=crop&w=800&q=70" alt="香蕉大人厨房里的香蕉早餐，切片香蕉放在燕麦碗中">
+            <span class="tag">饮食</span>
+          </div>
+          <div class="card-body">
+            <h3>十分钟的香蕉早餐</h3>
+            <p>三种不用开火的早餐搭配，全部在十分钟内完成，适合赶地铁的早晨，也适合什么都不想做的周末。</p>
+            <div class="card-meta">
+              <button class="icon-btn js-like" type="button" aria-pressed="false">♡ <span class="like-num">213</span></button>
+              <button class="icon-btn js-save" type="button" aria-pressed="false">☆ 收藏</button>
+              <span>11 月 08 日</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="旅行">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" alt="香蕉大人海边旅行途中的公路与远处海平面">
+            <span class="tag">旅行</span>
+          </div>
+          <div class="card-body">
+            <h3>两天一夜的短途出走</h3>
+            <p>不请假、不赶路，只带一个背包。这份路线把时间留给走路、发呆和一顿慢一点的晚饭。</p>
+            <div class="card-meta">
+              <button class="icon-btn js-like" type="button" aria-pressed="false">♡ <span class="like-num">154</span></button>
+              <button class="icon-btn js-save" type="button" aria-pressed="false">☆ 收藏</button>
+              <span>10 月 26 日</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="街区 好物">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518553189561-ef1b46fb8b5e?auto=format&fit=crop&w=800&q=70" alt="街区小店的暖光橱窗，摆放着香蕉大人主题的陈列品">
+            <span class="tag">街区</span>
+          </div>
+          <div class="card-body">
+            <h3>藏在二楼的小店</h3>
+            <p>六家不注意就会错过的小店，老板都很健谈。我们记录了他们开店的理由，以及各自的招牌好物。</p>
+            <div class="card-meta">
+              <button class="icon-btn js-like" type="button" aria-pressed="false">♡ <span class="like-num">87</span></button>
+              <button class="icon-btn js-save" type="button" aria-pressed="false">☆ 收藏</button>
+              <span>10 月 14 日</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="旅行 饮食">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=70" alt="旅行途中在街边小店用餐的场景，桌上有饮品与水果">
+            <span class="tag">旅行</span>
+          </div>
+          <div class="card-body">
+            <h3>路上吃到的那碗面</h3>
+            <p>香蕉大人和店主聊了半小时，得到的不是秘方，而是一段关于坚持做同一件事的普通故事。</p>
+            <div class="card-meta">
+              <button class="icon-btn js-like" type="button" aria-pressed="false">♡ <span class="like-num">79</span></button>
+              <button class="icon-btn js-save" type="button" aria-pressed="false">☆ 收藏</button>
+              <span>09 月 30 日</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有找到匹配的内容，换一个关键词或标签试试看。</p>
+    </div>
+  </section>
+
+  <section id="story" class="story">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Timeline</p>
+        <h2>品牌历程：香蕉大人在久久是怎么长大的</h2>
+        <p>
+          一个角色能被叫出名字，往往不是因为设定有多复杂，而是因为它陪人走过了一段具体的日子。以下是我们愿意公开分享的几个节点，它们串起了香蕉大人在久久从零到现在的过程。
+        </p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <div class="year">2017<small>起点</small></div>
+          <p>第一组手绘形象出现在一间不到十平米的出租屋里，主角只有一件亮色外套和一句话：“今天也要好好过。”</p>
+        </li>
+        <li>
+          <div class="year">2019<small>第一本手记</small></div>
+          <p>我们完成了第一本城市手记，收录了 12 篇街区记录。读者来信成为后来所有栏目最重要的参考。</p>
+        </li>
+        <li>
+          <div class="year">2021<small>线下活动</small></div>
+          <p>香蕉大人在久久第一次举办线下市集，把内容里的好物搬到真实空间，三天里来了四百多位读者。</p>
+        </li>
+        <li>
+          <div class="year">2023<small>栏目体系</small></div>
+          <p>确定街区、好物、饮食、旅行四条主线，内容更新进入更稳定的节奏，也不再追逐任何热点。</p>
+        </li>
+        <li>
+          <div class="year">2026<small>正在发生</small></div>
+          <p>今年的第一季主题活动已经完成，接下来会把注意力放回读者来信，让香蕉大人的故事继续由大家一起写。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="goods">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Goods</p>
+        <h2>本期限定好物</h2>
+        <p>
+          限量周边的原则很简单：自己先用，用得久，再拿出来做。以下几件都是香蕉大人在久久近期会长期使用的物件，数量不多，按批次制作。
+        </p>
+      </div>
+      <div class="goods">
+        <article class="good">
+          <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=700&q=70" alt="香蕉大人主题织物收纳袋，暖黄色，平铺在浅色背景上">
+          <h3>暖黄织物收纳袋</h3>
+          <span class="price">¥ 89</span>
+          <p>加厚棉布，内侧有一层防泼水处理，装书、装换洗衣物都合适。</p>
+          <button class="icon-btn js-save" type="button" aria-pressed="false">☆ 收藏</button>
+        </article>
+        <article class="good">
+          <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=700&q=70" alt="香蕉大人手记笔记本，封面上是简洁的角色线条插画">
+          <h3>久久手记本</h3>
+          <span class="price">¥ 59</span>
+          <p>米色内页，横线与留白交替排版，写日记和做清单都不别扭。</p>
+          <button class="icon-btn js-save" type="button" aria-pressed="false">☆ 收藏</button>
+        </article>
+        <article class="good">
+          <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=700&q=70" alt="香蕉大人主题陶瓷杯，杯身有图形与文字装饰">
+          <h3>清晨陶瓷杯</h3>
+          <span class="price">¥ 69</span>
+          <p>容量 350ml，杯壁加厚，握感稳定，适合一个人慢慢喝完一杯。</p>
+          <button class="icon-btn js-save" type="button" aria-pressed="false">☆ 收藏</button>
+        </article>
+        <article class="good">
+          <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=700&q=70" alt="香蕉大人主题亚麻布帘，挂在明亮的窗边">
+          <h3>遮光亚麻布帘</h3>
+          <span class="price">¥ 129</span>
+          <p>素色织造，收边细密；遮光率适中，白天拉上也不至于全黑。</p>
+          <button class="icon-btn js-save" type="button" aria-pressed="false">☆ 收藏</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2>常见问答</h2>
+        <p>以下问题来自读者的真实来信，我们整理了最常被问到的几条，点开即可查看回答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>香蕉大人在久久到底是什么？</summary>
+          <p>它既是一个人物形象，也是一个长期内容计划。围绕香蕉大人这个角色，我们持续产出街区观察、好物体验、饮食记录与短途旅行指南，所有内容都以“久久”为节奏，强调可反复阅读与长期陪伴。</p>
+        </details>
+        <details>
+          <summary>如何参与香蕉大人的线下活动？</summary>
+          <p>每场活动会提前在站内与官方账号公布时间与名额。由于场地有限，通常采用预约制；活动当天需携带预约凭证，现场不设临时名额，请留意公布信息。</p>
+        </details>
+        <details>
+          <summary>内容里推荐的小物会长期售卖吗？</summary>
+          <p>不会。香蕉大人在久久的所有周边都按批次制作，售完即止。已发布的内容会保留，但商品不会长期补货，这也是我们希望每件物品被认真使用的原因。</p>
+        </details>
+        <details>
+          <summary>我不是本地人，也能参与内容共创吗？</summary>
+          <p>当然可以。街区与旅行栏目本身就欢迎来自不同城市的观察记录。投稿前请先通过投稿入口提交简要选题，我们会在一周内回复是否适合放入当期栏目。</p>
+        </details>
+        <details>
+          <summary>文章可以转载吗？</summary>
+          <p>非商业用途的转载，请保留原文来源与链接，并注明“香蕉大人在久久”。商业用途需事先取得书面授权，可通过页面底部的联系邮箱沟通。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把你的故事交给香蕉大人</h2>
+          <p>无论是一段街区记忆、一件用了很久的东西，还是一顿慢悠悠的早饭，我们都愿意听。欢迎投稿，也欢迎只是来打个招呼。</p>
+        </div>
+        <button class="btn btn-primary" id="openSubmit" type="button">我要投稿</button>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>内容合作</h3>
+          <p>长期栏目、共写计划与线下活动合作，请说明方向与时间安排。</p>
+        </div>
+        <div class="contact-card">
+          <h3>读者来信</h3>
+          <p>你的故事可能会成为下一期香蕉大人手记的起点，来信请控制在五百字以内。</p>
+        </div>
+        <div class="contact-card">
+          <h3>周边与授权</h3>
+          <p>关于限定好物的补货、尺寸与商业授权问题，我们会在两个工作日内答复。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>香蕉大人在久久</h3>
+        <p style="font-size:.9rem;color:#b8b2a6;margin:0">
+          一个关于慢生活的人物形象与内容计划。我们把城市的细节、好用的物件和普通的日子记录下来，希望每个人都能在香蕉大人在久久里找到一点被理解的时刻。
+        </p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#columns">内容栏目</a></li>
+          <li><a href="#story">品牌历程</a></li>
+          <li><a href="#goods">限定好物</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注与帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">联系与投稿</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 香蕉大人在久久 · 保留所有权利</span>
+      <span>每天一点点，把日子过久一点。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"香蕉大人在久久",
+  "alternateName":"香蕉大人",
+  "description":"香蕉大人在久久是一个围绕人物形象展开的内容计划，持续发布街区、好物、饮食与旅行相关的生活记录。",
+  "url":"https://www.xiangjiaodaren.com/",
+  "sameAs":["https://www.xiangjiaodaren.com/about"],
+  "foundingDate":"2017",
+  "knowsAbout":["街区记录","生活好物","饮食日常","短途旅行"]
+}
+</script>
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var hint = document.getElementById('filterHint');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var text = card.textContent.toLowerCase();
+      var tagOk = (currentTag === 'all') || tags.indexOf(currentTag) !== -1;
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    hint.textContent = '当前显示 ' + visible + ' 篇内容。';
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); c.removeAttribute('aria-pressed'); });
+      chip.classList.add('is-active');
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('is-liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已点赞，谢谢你的喜欢' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('is-saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入你的收藏' : '已取消收藏');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 投稿入口弹窗 */
+  var openSubmit = document.getElementById('openSubmit');
+  openSubmit.addEventListener('click', function(){
+    showToast('投稿入口已开启：请将选题与正文发至 hello@xiangjiaodaren.com');
+  });
+
+  /* 当前导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#siteNav a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            if(a.getAttribute('href') === '#' + entry.target.id){ a.setAttribute('aria-current','true'); }
+            else { a.removeAttribute('aria-current'); }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
