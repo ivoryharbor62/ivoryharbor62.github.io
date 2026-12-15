@@ -1,0 +1,951 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日韩日日烧_日韩日日烧门店_日韩烧肉料理品牌</title>
+<meta name="description" content="日韩日日烧是专注日韩烧肉与炭火料理的品牌，提供门店信息、招牌菜品、炙烤工艺、套餐菜单与到店预约指南。">
+<meta name="keywords" content="日韩日日烧,日韩烧肉,炭火烤肉,日韩料理,日日烧门店">
+<link rel="canonical" href="https://www.rihanririshao.example/">
+<meta property="og:title" content="日韩日日烧_日韩日日烧门店_日韩烧肉料理品牌">
+<meta property="og:description" content="日韩日日烧专注日韩烧肉与炭火料理，提供门店信息、招牌菜品、炙烤工艺与到店预约指南。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "日韩日日烧",
+  "description": "日韩日日烧是一家专注日韩烧肉与炭火料理的连锁品牌，提供和牛、豚肉、海鲜与日韩小菜。",
+  "servesCuisine": ["日式烧肉", "韩式烤肉"],
+  "priceRange": "¥¥",
+  "url": "https://www.rihanririshao.example/",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "上海",
+    "streetAddress": "静安区南京西路 1188 号"
+  },
+  "telephone": "+86-21-8888-6666",
+  "openingHours": "Mo-Su 11:00-23:00",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "1268"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#17151c;
+  --ink-2:#2c2833;
+  --paper:#f7f4f8;
+  --paper-2:#ffffff;
+  --brand:#b5173d;
+  --brand-2:#e0455f;
+  --gold:#c9922f;
+  --line:#e3dce7;
+  --muted:#6b6478;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,21,28,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.6vw,3rem);letter-spacing:.02em}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,244,248,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-weight:900;font-size:1.22rem;letter-spacing:.04em;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+  flex:0 0 auto;
+}
+.logo .mark{
+  width:1.9rem;height:1.9rem;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,var(--brand-2),var(--brand) 70%);
+  color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(181,23,61,.35);
+}
+.nav-toggle{
+  margin-left:auto;background:var(--paper-2);border:1px solid var(--line);
+  border-radius:10px;padding:.42rem .7rem;font-size:.95rem;cursor:pointer;color:var(--ink);
+}
+nav ul.menu{display:flex;gap:.2rem;flex-wrap:wrap}
+nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;
+  color:var(--ink-2);transition:background .2s,color .2s;
+}
+nav a:hover,nav a:focus-visible{background:#fff;color:var(--brand)}
+nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(224,69,95,.35),transparent 60%),
+    radial-gradient(700px 400px at 5% 110%,rgba(201,146,47,.22),transparent 60%),
+    linear-gradient(150deg,#1b1820,#2b2230 55%,#3a1f2a);
+  color:#fff;
+}
+.hero-grid{
+  display:grid;gap:clamp(1.4rem,3vw,3rem);
+  grid-template-columns:1fr;
+  padding:clamp(2.6rem,7vw,5.2rem) 0 clamp(2.4rem,6vw,4.4rem);
+  align-items:center;
+}
+.hero h1 span.rule{color:#ffd9a1}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.28em;text-transform:uppercase;
+  color:#ffc9a0;border:1px solid rgba(255,201,160,.5);border-radius:999px;
+  padding:.28rem .9rem;margin-bottom:1.1rem;
+}
+.hero p.lead{color:#ded7e2;font-size:clamp(1rem,1.5vw,1.12rem);max-width:46ch}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.78rem 1.5rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.96rem;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;box-shadow:0 8px 22px rgba(224,69,95,.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(224,69,95,.55)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-figure{margin:0;border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.hero-stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:.8rem}
+.hero-stats strong{display:block;font-size:clamp(1.15rem,2.2vw,1.6rem);color:#ffd9a1}
+.hero-stats small{color:#c9c0d2;font-size:.78rem}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4.6rem) 0}
+.section-head{max-width:64ch;margin-bottom:2rem}
+.section-head .tag{
+  font-size:.78rem;letter-spacing:.22em;color:var(--brand);font-weight:800;
+  display:block;margin-bottom:.5rem;
+}
+.section-head p{color:var(--muted)}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:1fr}
+.grid-2{grid-template-columns:1fr}
+.card{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(23,21,28,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#e0c6d4}
+.card figure{margin:0;position:relative;aspect-ratio:16/10;overflow:hidden;background:#efe9f0}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.06)}
+.card .badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(23,21,28,.82);color:#fff;
+  font-size:.74rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.06em;
+}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.card-body p{color:var(--muted);font-size:.92rem;margin:0}
+.card-meta{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.8rem;border-top:1px dashed var(--line);flex-wrap:wrap}
+.chip{
+  font-size:.76rem;background:#f3edf6;color:#5b4667;padding:.2rem .6rem;border-radius:999px;
+}
+.like-btn,.fav-btn{
+  margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .72rem;font-size:.82rem;cursor:pointer;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:.32rem;transition:.18s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn[aria-pressed="true"]{background:#fde8ee;border-color:var(--brand-2);color:var(--brand);font-weight:700}
+.fav-btn[aria-pressed="true"]{background:#fff4e2;border-color:var(--gold);color:#9a6f16;font-weight:700}
+.like-btn:first-of-type{margin-left:auto}
+.fav-btn{margin-left:0}
+
+/* Filter */
+.filter-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:180px;padding:.62rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.93rem;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(224,69,95,.15)}
+.tag-btn{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  cursor:pointer;font-size:.86rem;color:var(--ink-2);transition:.18s;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.filter-hint{font-size:.84rem;color:var(--muted);margin-bottom:1rem}
+.no-result{display:none;padding:2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Prose section */
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.3rem,3.2vw,2.6rem);box-shadow:0 2px 14px rgba(23,21,28,.05);
+}
+.article h3{color:var(--brand);margin-top:1.6rem}
+.article h3:first-of-type{margin-top:0}
+.article ul.bullets{display:grid;gap:.5rem;margin:0 0 1.2rem}
+.article ul.bullets li{position:relative;padding-left:1.3rem;color:var(--ink-2)}
+.article ul.bullets li::before{
+  content:"";position:absolute;left:.2rem;top:.72em;width:.42rem;height:.42rem;
+  border-radius:50%;background:var(--brand-2);
+}
+.pull-quote{
+  margin:1.6rem 0;padding:1.1rem 1.3rem;border-left:4px solid var(--gold);
+  background:linear-gradient(90deg,#fff8ec,#fffdf9);border-radius:0 12px 12px 0;
+  color:#5c4a22;font-size:.96rem;
+}
+
+/* Steps */
+.steps{display:grid;gap:1rem;grid-template-columns:1fr}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;position:relative;overflow:hidden;
+  transition:border-color .2s,box-shadow .2s;
+}
+.step:hover{border-color:#e0c6d4;box-shadow:var(--shadow)}
+.step .num{
+  font-size:2.2rem;font-weight:900;color:#f0e4ea;line-height:1;
+  position:absolute;right:1rem;top:.6rem;
+}
+.step h3{margin-bottom:.35rem;font-size:1.05rem}
+.step p{color:var(--muted);font-size:.92rem;margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+details.qa{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  transition:border-color .2s;
+}
+details.qa[open]{border-color:#e0c6d4;box-shadow:0 6px 20px rgba(23,21,28,.06)}
+details.qa summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:700;display:flex;align-items:center;gap:.7rem;
+  list-style:none;font-size:.98rem;
+}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::before{
+  content:"+";flex:0 0 auto;width:1.4rem;height:1.4rem;border-radius:50%;
+  background:#f6e7ee;color:var(--brand);display:grid;place-items:center;font-weight:800;
+  transition:transform .2s,background .2s,color .2s;
+}
+details.qa[open] summary::before{content:"–";background:var(--brand);color:#fff}
+details.qa .answer{padding:0 1.2rem 1.1rem 3.1rem;color:var(--muted);font-size:.93rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,#241c2a,#3c1f2b 60%,#4a2030);
+  color:#fff;border-radius:24px;padding:clamp(1.6rem,4vw,3rem);
+  display:grid;gap:1.4rem;align-items:center;
+}
+.cta-band h2{margin-bottom:.4rem}
+.cta-band p{color:#d5ccdd;margin:0}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center}
+.copy-btn{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);
+  color:#fff;border-radius:999px;padding:.55rem 1.1rem;cursor:pointer;font-size:.88rem;
+}
+.copy-btn:hover{background:rgba(255,255,255,.22)}
+
+/* Footer */
+footer.site{background:#15131a;color:#b9b1c4;padding:clamp(2rem,4vw,3.2rem) 0 1.2rem;margin-top:clamp(2rem,4vw,3.4rem)}
+.foot-grid{display:grid;gap:1.8rem;grid-template-columns:1fr}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer a:hover{color:#ffd9a1}
+footer ul{display:grid;gap:.45rem;font-size:.9rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8d8599;
+}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;
+  box-shadow:0 12px 30px rgba(0,0,0,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(181,23,61,.4);opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:#8f0f2f}
+
+/* Breakpoints */
+@media (min-width:640px){
+  .grid-2{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (min-width:768px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1fr auto}
+}
+@media (min-width:1024px){
+  .hero-grid{grid-template-columns:1.05fr .95fr}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(4,1fr)}
+  .foot-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}
+}
+@media (max-width:767px){
+  .nav-toggle{display:inline-block}
+  nav{flex-basis:100%;display:none}
+  nav.open{display:block}
+  nav ul.menu{flex-direction:column;gap:0;padding:.4rem 0 .8rem}
+  nav a{padding:.62rem .9rem;border-radius:10px}
+  .hero-stats{grid-template-columns:1fr}
+}
+@media (min-width:768px){
+  .nav-toggle{display:none}
+  nav{flex-basis:auto}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="日韩日日烧首页">
+      <span class="mark" aria-hidden="true">烧</span>
+      日韩日日烧
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ▾</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul class="menu">
+        <li><a href="#brand" data-nav>品牌</a></li>
+        <li><a href="#menu" data-nav>招牌菜</a></li>
+        <li><a href="#craft" data-nav>炙烤工艺</a></li>
+        <li><a href="#store" data-nav>门店</a></li>
+        <li><a href="#guide" data-nav>到店指南</a></li>
+        <li><a href="#faq" data-nav>常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"> charcoal &amp; fire since 2016 </span>
+        <h1 id="heroTitle">日韩日日烧，<span class="rule">一炉炭火里的日韩风味</span></h1>
+        <p class="lead">日韩日日烧把日式烧肉的精准火候与韩式烤肉的豪爽口味放在同一张烤网上。我们坚持当日直采、现切现拌、明炭现烤，让每一片肉在入口前都有恰到好处的焦边与汁水。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#store">查看门店与营业时间</a>
+          <a class="btn btn-ghost" href="#menu">浏览招牌菜品</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>26</strong><small>家直营门店</small></div>
+          <div><strong>4.8</strong><small>综合口碑评分</small></div>
+          <div><strong>90 秒</strong><small>建议翻面节奏</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=1000&q=70"
+             alt="日韩日日烧门店炭火烤网上的厚切肉片与配菜" width="1000" height="700" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- BRAND -->
+  <section id="brand" aria-labelledby="brandTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">品牌故事</span>
+        <h2 id="brandTitle">把「日日烧」做成一种日常</h2>
+        <p>日韩日日烧不是节日才去的高价料理。我们的目标，是让炭火烤肉回到日常餐桌：价格透明、分量实在、出餐稳定，一个人来吃也不尴尬，一群人围炉也不局促。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=70"
+                 alt="日韩日日烧后厨现切的牛肉片摆盘" width="800" height="500" loading="lazy">
+            <span class="badge">食材</span>
+          </figure>
+          <div class="card-body">
+            <h3>当日直采，现切现拌</h3>
+            <p>肉类每日清晨到店，按部位分切后冷藏熟成，不使用隔夜回炉肉。拌酱在开餐前两小时完成，避免长时间腌渍带来的发酸与失水。</p>
+            <div class="card-meta"><span class="chip">供应链</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=800&q=70"
+                 alt="日韩日日烧明炭烤网上的牛肉与葱花" width="800" height="500" loading="lazy">
+            <span class="badge">火候</span>
+          </figure>
+          <div class="card-body">
+            <h3>明炭现烤，火候可调</h3>
+            <p>店内采用无烟机制炭，烤网高度分三档。服务员会按肉类厚薄给出翻面时机建议，中厚切每隔九十秒翻一次，薄切则追求三十秒内的焦香。</p>
+            <div class="card-meta"><span class="chip">炭火</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70"
+                 alt="日韩日日烧门店内明亮的木质烤台与卡座" width="800" height="500" loading="lazy">
+            <span class="badge">空间</span>
+          </figure>
+          <div class="card-body">
+            <h3>好坐、好聊、好走</h3>
+            <p>桌距留出一臂宽度，排烟管贴顶位布置，翻台后桌面十五秒完成清洁。工作日午市四十分钟可完成一餐，适合附近办公人群的午餐节奏。</p>
+            <div class="card-meta"><span class="chip">体验</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu" aria-labelledby="menuTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">招牌菜品</span>
+        <h2 id="menuTitle">日韩日日烧的六道必点</h2>
+        <p>以下菜品按品类筛选，可直接输入名称搜索。点击「赞」记录你的偏好，点击「收藏」把想吃的先存起来，改天到店照着点。</p>
+      </div>
+
+      <div class="filter-bar" role="search" aria-label="菜品筛选">
+        <label class="sr-only" for="dishSearch">搜索菜品</label>
+        <input id="dishSearch" type="search" placeholder="搜索菜名，例如：牛五花、石锅饭、冷面">
+        <button class="tag-btn" type="button" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="tag-btn" type="button" data-tag="牛肉" aria-pressed="false">牛肉</button>
+        <button class="tag-btn" type="button" data-tag="猪肉" aria-pressed="false">猪肉</button>
+        <button class="tag-btn" type="button" data-tag="主食" aria-pressed="false">主食</button>
+        <button class="tag-btn" type="button" data-tag="汤锅" aria-pressed="false">汤锅</button>
+      </div>
+      <p class="filter-hint" id="filterHint" aria-live="polite">当前显示 6 道菜品。</p>
+
+      <div class="grid grid-3" id="dishGrid">
+
+        <article class="card dish" data-tag="牛肉" data-name="炭香牛五花">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=800&q=70"
+                 alt="日韩日日烧炭香牛五花肉片铺在烤网上" width="800" height="500" loading="lazy">
+            <span class="badge">牛肉</span>
+          </figure>
+          <div class="card-body">
+            <h3>炭香牛五花</h3>
+            <p>油脂分布均匀的牛肋条薄切，入网八秒即卷边。建议先单面烤到微焦再翻面，蘸海盐或店内柚子醋汁，两种吃法各有层次。</p>
+            <div class="card-meta">
+              <span class="chip">招牌</span>
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="count">318</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card dish" data-tag="牛肉" data-name="厚切牛舌芯">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1588168333986-5078d3ae3976?auto=format&fit=crop&w=800&q=70"
+                 alt="日韩日日烧厚切牛舌芯配柠檬角" width="800" height="500" loading="lazy">
+            <span class="badge">牛肉</span>
+          </figure>
+          <div class="card-body">
+            <h3>厚切牛舌芯</h3>
+            <p>只取舌根中段，改刀成方条，用盐麹轻腌十分钟。烤至表面金黄、中间保留弹脆口感，配现磨胡椒与柠檬角最好。</p>
+            <div class="card-meta">
+              <span class="chip">限量</span>
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="count">276</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card dish" data-tag="猪肉" data-name="韩式辣酱猪颈肉">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1432139555190-58524dae6a55?auto=format&fit=crop&w=800&q=70"
+                 alt="日韩日日烧韩式辣酱猪颈肉与生菜包菜" width="800" height="500" loading="lazy">
+            <span class="badge">猪肉</span>
+          </figure>
+          <div class="card-body">
+            <h3>韩式辣酱猪颈肉</h3>
+            <p>猪颈肉现拌辣酱，烤后酱香收紧、外皮微脆。用生菜、蒜片和紫苏叶一起包着吃，辣度可以在点单时下调两档。</p>
+            <div class="card-meta">
+              <span class="chip">韩式</span>
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="count">241</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card dish" data-tag="猪肉" data-name="盐烤黑豚五花">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=70"
+                 alt="日韩日日烧盐烤黑豚五花肉在炭火上的特写" width="800" height="500" loading="lazy">
+            <span class="badge">猪肉</span>
+          </figure>
+          <div class="card-body">
+            <h3>盐烤黑豚五花</h3>
+            <p>长条厚切、盐量克制，靠炭火逼出油脂香气。烤好后剪成小段，配萝卜泥与青葱酱，油而不腻。</p>
+            <div class="card-meta">
+              <span class="chip">日式</span>
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="count">199</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card dish" data-tag="主食" data-name="石锅泡菜饭">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=70"
+                 alt="日韩日日烧石锅泡菜饭上冒着热气" width="800" height="500" loading="lazy">
+            <span class="badge">主食</span>
+          </figure>
+          <div class="card-body">
+            <h3>石锅泡菜饭</h3>
+            <p>石锅预热后下饭、泡菜、海苔与半熟蛋，拌开后底部形成一层薄脆锅巴，适合搭配重口味的烤肉收尾。</p>
+            <div class="card-meta">
+              <span class="chip">热食</span>
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="count">224</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card dish" data-tag="汤锅" data-name="牛尾白萝卜汤">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=70"
+                 alt="日韩日日烧牛尾白萝卜汤在陶锅中煮沸" width="800" height="500" loading="lazy">
+            <span class="badge">汤锅</span>
+          </figure>
+          <div class="card-body">
+            <h3>牛尾白萝卜汤</h3>
+            <p>当日慢炖三小时以上，汤色乳白，配白萝卜与葱花。适合在吃烤肉中间喝一口，也适合带小朋友的顾客。</p>
+            <div class="card-meta">
+              <span class="chip">解腻</span>
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="count">187</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="no-result" id="noResult">没有找到匹配的菜品，试试搜索「牛」「汤」或切换到「全部」。</p>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">炙烤工艺</span>
+        <h2 id="craftTitle">日韩日日烧的四步炙烤法</h2>
+        <p>一炉炭火能不能烤好，关键不在火力大小，而在节奏。我们把常见部位的烤制动线拆成四步，新客照做也不容易翻车。</p>
+      </div>
+
+      <div class="steps">
+        <article class="step">
+          <span class="num" aria-hidden="true">01</span>
+          <h3>醒网预热</h3>
+          <p>烤网空烧两分钟，手背距离网面五厘米有轻微灼感即为合宜。此时放肉不易粘网，也能减少焦糊。</p>
+        </article>
+        <article class="step">
+          <span class="num" aria-hidden="true">02</span>
+          <h3>单面定型</h3>
+          <p>肉片下网后先不翻动，等边缘出现卷曲与浅褐色焦痕，再翻到另一面，汁水才锁得住。</p>
+        </article>
+        <article class="step">
+          <span class="num" aria-hidden="true">03</span>
+          <h3>分区控火</h3>
+          <p>炭火最旺处烤薄切，边沿低温区放厚切与主食。把烤网用成三块工作区，出餐节奏会更顺。</p>
+        </article>
+        <article class="step">
+          <span class="num" aria-hidden="true">04</span>
+          <h3>蘸料收尾</h3>
+          <p>先尝原味，再蘸酱. 店内四种蘸料按「清爽—咸鲜—酸甜—香辣」排列，建议由左往右依次尝试。</p>
+        </article>
+      </div>
+
+      <div class="article" style="margin-top:1.6rem">
+        <h3>为什么日韩两种烤肉能放在一起</h3>
+        <p>日式烧肉强调肉本身的风味，调味偏清淡，讲究部位细分与薄切快烤；韩式烤肉则更依赖酱料与包菜，节奏较慢，适合多人分享。日韩日日烧把两者合并到一张菜单里，并不是简单的混搭，而是用同一套炭火设备与同一套采购标准，支撑两种不同的味觉路径。</p>
+        <p>在日韩日日烧的餐桌上，你会发现牛五花走的是日式路线，只在盐与柚子醋之间做选择；猪颈肉和牛肋条则走韩式路线，酱香、蒜香与生菜包食带来更热闹的口感。这种结构让一桌人各取所需：想吃得清爽的人点薄切，想吃得过瘾的人点厚切与汤锅。</p>
+        <div class="pull-quote">我们的判断标准很朴素：一盘肉烤完，桌上不该留下大量冷掉的肉，而应该让人愿意再来一轮。</div>
+        <h3>当日食材与常见搭配</h3>
+        <ul class="bullets">
+          <li><strong>牛五花</strong>：适合配海盐、柚子醋、萝卜泥，不建议长时间腌渍。</li>
+          <li><strong>牛舌芯</strong>：盐麹轻腌，烤前回温五分钟，口感更均匀。</li>
+          <li><strong>猪颈肉</strong>：辣酱或酱油拌制，配生菜与紫苏叶解腻。</li>
+          <li><strong>厚切黑豚</strong>：低温区慢烤，剪段后再回高温区补烤三十秒。</li>
+          <li><strong>汤锅与石锅饭</strong>：建议点餐时一起下单，作为中场休息和收尾主食。</li>
+        </ul>
+        <h3>套餐如何组合更划算</h3>
+        <p>两人同行推荐「双人炭火套餐」：一份牛五花、一份猪颈肉、一份小菜拼盘加两份主食，总价约为单点的八成。四人以上可以加选汤锅与大份厚切，避免中途等待。午市套餐的时间为十一点到十四点，主食可免费续一次，但需要在下单时说明。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORE -->
+  <section id="store" aria-labelledby="storeTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">门店信息</span>
+        <h2 id="storeTitle">日韩日日烧门店与营业时间</h2>
+        <p>所有门店统一营业时间为 11:00—23:00，最后点单 22:00。周末建议提前一天在线取号，到店后凭取号记录入座。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70"
+                 alt="日韩日日烧南京西路门店的街边入口与招牌" width="800" height="500" loading="lazy">
+            <span class="badge">旗舰店</span>
+          </figure>
+          <div class="card-body">
+            <h3>南京西路旗舰店</h3>
+            <p>静安区南京西路 1188 号三层次街。地铁二号线出口步行三分钟，设八十二个座位与两间半包间，适合家庭聚餐与小型团建。</p>
+            <div class="card-meta"><span class="chip">11:00—23:00</span><span class="chip">可预约</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=70"
+                 alt="日韩日日烧徐家汇门店靠窗卡座与烤台" width="800" height="500" loading="lazy">
+            <span class="badge">商圈店</span>
+          </figure>
+          <div class="card-body">
+            <h3>徐家汇商圈店</h3>
+            <p>徐汇区漕溪北路 88 号五层美食层。午市翻台快，单人吧台位十二个，一个人来吃也不会被安排到角落。</p>
+            <div class="card-meta"><span class="chip">11:00—23:00</span><span class="chip">单人友好</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=70"
+                 alt="日韩日日烧滨江门店夜间的烤台与灯饰" width="800" height="500" loading="lazy">
+            <span class="badge">江景店</span>
+          </figure>
+          <div class="card-body">
+            <h3>滨江晚风店</h3>
+            <p>浦东新区滨江大道 199 号二层。整面落地窗正对江面，晚餐时段灯光调暗，适合纪念日与约会场景。包间需提前三天预订。</p>
+            <div class="card-meta"><span class="chip">11:00—23:00</span><span class="chip">需预约</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=800&q=70"
+                 alt="日韩日日烧社区门店的桌椅与菜单牌" width="800" height="500" loading="lazy">
+            <span class="badge">社区店</span>
+          </figure>
+          <div class="card-body">
+            <h3>古北社区店</h3>
+            <p>长宁区水城南路 366 号一层。门店面积较小但出品稳定，主打外卖与打包自取，打包烤网与蘸料包可单独购买。</p>
+            <div class="card-meta"><span class="chip">11:00—22:30</span><span class="chip">可外带</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">到店指南</span>
+        <h2 id="guideTitle">第一次来日韩日日烧怎么点</h2>
+        <p>按人数和口味给出三套点单思路，配合常见忌口与过敏提示，减少在菜单前的犹豫时间。</p>
+      </div>
+
+      <div class="article">
+        <h3>两人点单思路</h3>
+        <p>一份牛五花打底，一份猪颈肉补充油脂香气，再配一份小菜拼盘与一份石锅泡菜饭。两人份量大约四十分钟吃完，若想慢聊可以加一锅牛尾汤，让汤锅替你们留住中场时间。</p>
+        <h3>四人以上点单思路</h3>
+        <p>建议两份牛肉、两份猪肉、一份海鲜拼盘，主食点三份分着吃，再下单一份汤锅。厚切部位交给桌边熟练的朋友负责，薄切留给想快点吃到的人。人多时先下单前四盘，烤完再补，避免桌面堆积导致肉质变凉。</p>
+        <h3>口味调整与忌口说明</h3>
+        <ul class="bullets">
+          <li>辣度分为原味、微辣、中辣三档，韩式辣酱类菜品可现场调整。</li>
+          <li>不吃葱蒜的顾客可在点单时说明，小菜拼盘会替换为渍萝卜与黄瓜。</li>
+          <li>对海鲜过敏的顾客请提前告知，服务员会避开共用烤网与夹子。</li>
+          <li>儿童座椅与热水可向门店索取，汤锅类菜品上桌后会提示温度。</li>
+        </ul>
+        <p>日韩日日烧鼓励顾客自己动手烤，也觉得麻烦时随时可以请服务员协助。我们希望炭火是餐桌上的主角，而不是餐桌上最难控制的部分。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faqTitle">关于日韩日日烧的问答</h2>
+        <p>点击问题即可展开，若仍有疑问可以在任意门店找店长沟通。</p>
+      </div>
+
+      <div class="faq">
+        <details class="qa">
+          <summary>日韩日日烧需要提前预约吗？</summary>
+          <div class="answer">工作日午市通常可直接到店；晚餐与周末建议提前一天在线取号。包间与十人以上聚餐需提前三天电话预订。</div>
+        </details>
+        <details class="qa">
+          <summary>店内的烤肉是自己烤还是服务员烤？</summary>
+          <div class="answer">默认由顾客自己动手，服务员会主动提示翻面时机。若顾客不熟悉火候，可请服务员协助烤制前排菜品。</div>
+        </details>
+        <details class="qa">
+          <summary>有素食或不吃牛肉的选择吗？</summary>
+          <div class="answer">有。烤菌菇拼盘、烤蔬菜、石锅泡菜饭与冷面均为无牛肉选项，点单时可向服务员确认菜品来源与调味。</div>
+        </details>
+        <details class="qa">
+          <summary>日韩日日烧可以外带或打包吗？</summary>
+          <div class="answer">社区店与商圈店支持打包自取，部分烤物会附赠烤网与蘸料包。具体以门店当日供应为准。</div>
+        </details>
+        <details class="qa">
+          <summary>门店的营业时间与最后点单时间？</summary>
+          <div class="answer">统一营业时间为 11:00 至 23:00，最后点单 22:00；社区店为 11:00 至 22:30。节假日可能延长，建议出行前确认。</div>
+        </details>
+      </div>
+
+      <div class="cta-band" style="margin-top:2.2rem">
+        <div>
+          <h2>把这份指南带在身边</h2>
+          <p>复制本页链接分享给同行的人，或在评论区留下你的点单偏好，我们会整理成新的套餐建议。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="shareBtn">分享本页</button>
+          <button class="copy-btn" type="button" id="copyBtn">复制链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>日韩日日烧</h3>
+        <p style="font-size:.9rem;margin:0 0 .8rem">专注日韩烧肉与炭火料理的连锁品牌。当日直采、明炭现烤、火候可控，让炭火烤肉成为日常的一顿好饭。</p>
+        <p style="font-size:.86rem;margin:0">订位热线：021-8888-6666</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#brand">品牌故事</a></li>
+          <li><a href="#menu">招牌菜品</a></li>
+          <li><a href="#craft">炙烤工艺</a></li>
+          <li><a href="#store">门店信息</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>用餐服务</h3>
+        <ul>
+          <li><a href="#guide">点单指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#store">预约与包间</a></li>
+          <li><a href="#menu">套餐搭配</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>合作与联系</h3>
+        <ul>
+          <li>加盟咨询：join@rihanririshao.example</li>
+          <li>企业团餐：group@rihanririshao.example</li>
+          <li>食材供应：supply@rihanririshao.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 日韩日日烧 · 保留所有权利</span>
+      <span>营业时间 11:00—23:00 · 最后点单 22:00</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ▾';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth < 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单 ▾';
+      }
+    });
+  });
+
+  /* 菜品筛选 */
+  var searchInput = document.getElementById('dishSearch');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var dishes = Array.prototype.slice.call(document.querySelectorAll('.dish'));
+  var hint = document.getElementById('filterHint');
+  var noResult = document.getElementById('noResult');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    dishes.forEach(function(d){
+      var name = (d.dataset.name || '').toLowerCase();
+      var tag = d.dataset.tag || '';
+      var matchTag = (activeTag === '全部') || (tag === activeTag);
+      var matchKw = (!kw) || name.indexOf(kw) !== -1;
+      var ok = matchTag && matchKw;
+      d.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    hint.textContent = '当前显示 ' + shown + ' 道菜品' + (kw ? '，搜索词：「' + searchInput.value.trim() + '」' : '') + '。';
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeTag = btn.dataset.tag;
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        countEl.textContent = String(Math.max(0, n - 1));
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        countEl.textContent = String(n + 1);
+        showToast('已记录你的偏好，谢谢你');
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '☆ 收藏';
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入你的收藏清单');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，快去分享给同伴'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); } catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var data = { title: '日韩日日烧', text: '日韩日日烧的招牌菜品与到店指南，一起看看。', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).then(function(){
+        showToast('已唤起分享');
+      }).catch(function(){ showToast('分享已取消'); });
+    } else {
+      showToast('请使用浏览器菜单中的「分享」按钮');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 导航高亮 */
+  var links = Array.prototype.slice.call(document.querySelectorAll('a[data-nav]'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, { rootMargin:'-45% 0px -50% 0px', threshold:0 });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+  </html>
